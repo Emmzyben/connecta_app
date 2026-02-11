@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "834477570383",
+    "firebase_url": "https://connecta-f12c3-default-rtdb.firebaseio.com",
+    "project_id": "connecta-f12c3",
+    "storage_bucket": "connecta-f12c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:834477570383:android:a2d8af8147bc87addeed3a",
+        "android_client_info": {
+          "package_name": "com.emiblaq.connectadatingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGhARoHpibAwEoGUoHLtAP6XlM_1rUJ3w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
