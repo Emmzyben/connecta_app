@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Connecta",
+    "slug": "connecta-dating-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/applogoo.png",
+    "scheme": "connecta",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/applogoo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "newArchEnabled": false,
+    "ios": {
+      "bundleIdentifier": "com.connectaltd.uk.app",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to upload and share photos with matches.",
+        "NSCameraUsageDescription": "This app needs access to your camera to take photos for your profile and chats.",
+        "NSPhotoLibraryAddUsageDescription": "This app needs permission to save photos to your library.",
+        "NSMicrophoneUsageDescription": "This app needs access to your microphone for video recording in chats.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/applogoo.png",
+        "backgroundColor": "#FF69B4"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.emiblaq.connectadatingapp"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/images/applogoo.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser",
+      "expo-image-picker",
+      "expo-notifications",
+      "@react-native-community/datetimepicker",
+      [
+        "@stripe/stripe-react-native",
+        {
+          "merchantIdentifier": "merchant.com.placeholder.identify",
+          "enableGooglePay": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "5fabec0a-a925-49cc-b1b4-8060d31d2852"
+      }
+    }
+  }
+}
